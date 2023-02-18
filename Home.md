@@ -3,11 +3,11 @@
 
 주요 기능은 로그인, 회원가입, 리덕스를 사용한 Todo CRUD입니다.
 
-## 사용 기술 및 라이브러리
-* React
-* TypeScript
-* Axios
-* Styled-Components
-* Redux
+## 기본 언어 및 기술
+1. 개발환경: React
+2. 상태관리: Redux 
+3. 스타일 라이브러리: Styled-Components
+4. 기타 라이브러리 및 툴: axios, react-icons, esLint, Prittier, Husky
+5. 배포환경: AWS3 + github action
 
 
