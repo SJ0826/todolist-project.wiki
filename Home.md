@@ -10,4 +10,7 @@
 4. 기타 라이브러리 및 툴: axios, react-icons, esLint, Prittier, Husky
 5. 배포환경: AWS3 + github action
 
+## 📄 프로젝트 확인하기
+
+🔎 [배포링크](http://todolist-sj0826.s3-website.ap-northeast-2.amazonaws.com)
 
